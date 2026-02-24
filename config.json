@@ -1,53 +1,54 @@
 {
   "hotel": {
-    "name": "Hotel Musterhaus",
-    "id": "A0000",
-    "url": "https://www.example.com",
-    "favicon": "https://www.example.com/favicon.ico",
-    "phone": "+39 0474 000000",
-    "email": "info@example.com",
-    "bookingUrl": "https://www.example.com/buchen"
+    "name": "Grüner Baum",
+    "id": "A1021",
+    "url": "http://www.gruenerbaum.it/",
+    "favicon": "https://www.gruenerbaum.it/favicon.ico",
+    "logo": "https://www.gruenerbaum.it/media/Logo-Brixen.png",
+    "phone": "",
+    "email": "",
+    "bookingUrl": "http://www.gruenerbaum.it/"
   },
   "theme": {
     "colors": {
-      "primary": "#2c5f2d",
-      "secondary": "#97bc62",
-      "accent": "#d4a843",
-      "text": "#1a1a1a",
-      "textLight": "#6b7280",
-      "background": "#fafaf8",
-      "backgroundAlt": "#f0ebe3",
+      "primary": "#2d5a27",
+      "secondary": "#8b4513",
+      "accent": "#d4af37",
+      "text": "#2c2c2c",
+      "textLight": "#666666",
+      "background": "#ffffff",
+      "backgroundAlt": "#f8f8f8",
       "white": "#ffffff"
     },
     "fonts": {
-      "heading": "Cormorant Garamond",
-      "body": "Lato"
+      "heading": "Playfair Display",
+      "body": "Open Sans"
     }
   },
   "hero": {
-    "text": "Willkommen im Paradies",
-    "description": "Erleben Sie unvergessliche Momente inmitten der Südtiroler Bergwelt. Ihr Rückzugsort für Körper und Seele.",
-    "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1600&q=80",
+    "text": "Südtiroler Gastfreundschaft im Herzen Brixens",
+    "description": "Entdecken Sie 4 einzigartige Hotels, 5.000 m² Wellness-Oase und die kulturelle Vielfalt der Domstadt. Hier ist Urlaub wie bei Freunden.",
+    "image": "https://www.gruenerbaum.it/media/91b2fe71-765e-4f74-aad3-d4e299e85837/1920_x_730/p=5/b23-3693.jpg",
     "ctaText": "Jetzt anfragen",
-    "ctaUrl": "https://www.example.com/buchen"
+    "ctaUrl": "http://www.gruenerbaum.it/"
   },
   "sections": {
     "about": {
       "enabled": true,
       "title": "Über uns",
-      "text": "Seit Generationen heißen wir Gäste aus aller Welt willkommen. Unser Haus verbindet alpinen Charme mit modernem Komfort.",
-      "image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800&q=80"
+      "text": "Die GrünerBaum Hotels vereinen vier charaktervolle Häuser mit 168 Zimmern im Herzen von Brixen. Familie Stremitzer empfängt Sie mit echter Südtiroler Gastfreundschaft, nur einen Katzensprung von der historischen Altstadt entfernt.",
+      "image": "https://www.gruenerbaum.it/media/a15135aa-54f7-42ac-b0d7-795a42307361/1920_x_1280/gruenerbaum-zimmer-9723-juniorsuitezirbe.jpg"
     },
     "gallery": {
       "enabled": true,
       "title": "Impressionen",
       "images": [
-        "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=600&q=80",
-        "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=600&q=80",
-        "https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=600&q=80",
-        "https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=600&q=80",
-        "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=600&q=80",
-        "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=600&q=80"
+        "https://www.gruenerbaum.it/media/a15135aa-54f7-42ac-b0d7-795a42307361/1920_x_1280/gruenerbaum-zimmer-9723-juniorsuitezirbe.jpg",
+        "https://www.gruenerbaum.it/media/2931ccde-ab83-4a5b-b1d4-a00cd56c6746/550_x_350/p=5/gruener-baum-ambiente-wellness-8697.jpg",
+        "https://www.gruenerbaum.it/media/4c4ab81f-0d1b-4785-9d9c-755706af1cfb/1920_x_1280/gruenerbaum-restaurant-3088.jpg",
+        "https://www.gruenerbaum.it/media/5c1866a9-bf82-4c28-8090-4b6ed3ae4e67/1920_x_1280/gruenerbaum-ambiente-8732.jpg",
+        "https://www.gruenerbaum.it/media/4bc81aa5-49f7-494e-9c5b-6cc4d851cb11/1920_x_1280/gruenerbaum-plose-ski-tv-brixen-kottersteger.jpg",
+        "https://www.gruenerbaum.it/media/668983cd-9475-40fa-8ac0-aa3f9acfd82b/634_x_410/gruenerbaum-zimmer-8592-familiensuitezirbe.jpg"
       ]
     },
     "cta": {
@@ -55,10 +56,10 @@
       "title": "Bereit für Ihren Traumurlaub?",
       "text": "Sichern Sie sich jetzt Ihren Wunschtermin.",
       "buttonText": "Verfügbarkeit prüfen",
-      "buttonUrl": "https://www.example.com/buchen"
+      "buttonUrl": "http://www.gruenerbaum.it/"
     }
   },
   "footer": {
-    "text": "© 2026 Hotel Musterhaus. Alle Rechte vorbehalten."
+    "text": "© 2026 Grüner Baum. Alle Rechte vorbehalten."
   }
 }
